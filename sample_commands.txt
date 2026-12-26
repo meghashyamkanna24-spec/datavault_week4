@@ -1,0 +1,17 @@
+CREATE TABLE students
+CREATE TABLE courses
+USE TABLE students
+INSERT name=Asha city=Guntur
+INSERT name=Rahul city=Vijayawada
+INDEX name
+SELECT WHERE name=Asha
+USE TABLE courses
+INSERT title=DSA weeks=4
+SELECT ALL
+CREATE TABLE bench
+USE TABLE bench
+GENERATE 10000
+INDEX id
+BENCHMARK WHERE id=9999
+SHOW TABLES
+QUIT
